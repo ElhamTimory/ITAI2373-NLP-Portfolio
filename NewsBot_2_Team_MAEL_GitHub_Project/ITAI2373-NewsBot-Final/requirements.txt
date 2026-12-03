@@ -1,0 +1,17 @@
+# Dependencies used by the NewsBot notebook and modular Python implementation.
+numpy>=1.26,<3
+pandas>=2.0,<3
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+spacy>=3.7,<4
+nltk>=3.8,<4
+langdetect==1.0.9
+plotly>=5,<7
+transformers>=4.44,<6
+torch>=2.2,<3
+sentence-transformers>=3,<6
+sentencepiece>=0.2,<1
+sacremoses>=0.1.1,<1
+python-docx>=1.1,<2
+PyMuPDF>=1.24,<2
+pytest>=8,<10
