@@ -106,3 +106,5 @@ This project helped us understand how different NLP techniques can work together
 
 We also learned the importance of teamwork, troubleshooting, and checking model results. NewsBot gave us practical experience applying NLP to a real-world problem.
 
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ElhamTimory/ITAI2373-NLP-Portfolio/blob/main/NewsBot_2_Team_MAEL_GitHub_Project/ITAI2373-NewsBot-Final/notebooks/NewsBot%20Intelligence%20System%202.0.ipynb)
